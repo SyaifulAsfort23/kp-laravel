@@ -1,77 +1,183 @@
-# Laravel 10 + SB Admin 2
+# 🚀 Panduan Kolaborasi Project 
 
-SB Admin 2 for Laravel 10.
+Project ini menggunakan **Laravel 10 + SB Admin 2**
+---
 
-| Laravel Version | Branch |
-|-----------------|--------|
-| 10              | main   |
-| 9               | 9.x   |
-| 8               | 8.x    |
+> ❗ **JANGAN coding langsung di branch `main`**
 
-## Requirements
+### Workflow Standar
 
-- PHP >= 8.1.0
-- BCMath PHP Extension
-- Ctype PHP Extension
-- JSON PHP Extension
-- Mbstring PHP Extension
-- OpenSSL PHP Extension
-- PDO PHP Extension
-- Tokenizer PHP Extension
-- XML PHP Extension
+```bash
+# 1. Ambil update terbaru
+git pull origin main
 
-## Installation
+# 2. Buat branch fitur masing-masing
+git checkout -b fitur-nama-fitur
 
-- Clone the repo and `cd` into it
-- Run `composer install`
-- Rename or copy `.env.example` file to `.env`
-- Run `php artisan key:generate`
-- Set your database credentials in your `.env` file
-- Run migration `php artisan migrate`
-- Make something awesome!
+# 3. Lakukan coding (Laravel / UI / dll)
 
-## Note
+# 4. Simpan perubahan
+git add .
+git commit -m "Tambah fitur xxx"
 
-Recommend to install this preset on a project that you are starting from scratch, otherwise your project's design might break.
+# 5. Kirim ke GitHub
+git push origin fitur-nama-fitur
+```
 
-## Credits
+### Setelah Push
 
-Laravel SB Admin 2 uses some open-source third-party libraries/packages, many thanks to the web community.
+1. Buka GitHub repository
+2. Klik **Compare & Pull Request**
+3. Pastikan target ke branch **`main`**
+4. Klik **Merge Pull Request**
 
-- Laravel - Open source framework.
-- LaravelEasyNav - Making managing navigation in Laravel easy.
-- SB Admin 2 - Thanks to Start Bootstrap.
+---
 
-## Preview
+## 👥 Aturan Branch
 
-`login`
+| Branch            | Fungsi                    |
+| ----------------- | ------------------------- |
+| `main`            | Kode stabil (hasil merge) |
+| `fitur-login`     | Fitur login               |
+| `fitur-dashboard` | Fitur dashboard           |
+| `fitur-crud-user` | CRUD user                 |
 
-<img src="https://imgur.com/YjGp6Sbl.png">
+📌 **1 orang = 1 branch fitur**
 
-***
+---
 
-`register`
+## 📦 Tech Stack
 
-<img src="https://imgur.com/Wj09cu4l.png">
+* **Framework**: Laravel 10
+* **Template Admin**: SB Admin 2
+* **PHP**: >= 8.1
+* **Database**: MySQL / MariaDB
 
-***
+---
 
-`dashboard`
+## ⚙️ Requirements
 
-<img src="https://imgur.com/CrmOfT5l.png">
+Pastikan environment kamu memenuhi:
 
-***
+* PHP >= 8.1.0
+* BCMath
+* Ctype
+* JSON
+* Mbstring
+* OpenSSL
+* PDO
+* Tokenizer
+* XML
 
-`profile`
+Cek PHP:
 
-<img src="https://imgur.com/5t4eS1rl.png">
+```bash
+php -v
+```
 
-***
+---
 
-`logout`
+## 🧩 Cara Clone & Setup Project (UNTUK ANGGOTA TIM)
 
-<img src="https://imgur.com/d9JclOYl.png">
+### 1️⃣ Clone Repository
 
-## License
+```bash
+git clone https://github.com/SyaifulAsfort23/kp-laravel.git
+cd kp-laravel
+```
 
-Licensed under the MIT license.
+---
+
+### 2️⃣ Install Dependency
+
+```bash
+composer install
+npm install
+```
+
+---
+
+### 3️⃣ Setup Environment
+
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+
+Edit file `.env` dan sesuaikan:
+
+```env
+DB_DATABASE=nama_db
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+---
+
+### 4️⃣ Migrasi Database
+
+```bash
+php artisan migrate
+```
+
+---
+
+### 5️⃣ Jalankan Project
+
+```bash
+php artisan serve
+```
+
+Buka di browser:
+👉 [http://127.0.0.1:8000](http://127.0.0.1:8000)
+
+---
+
+## ⚠️ Catatan Penting
+
+* File `.env` **TIDAK ikut GitHub**
+* Jangan push folder berikut:
+
+  * `/vendor`
+  * `/node_modules`
+* Selalu lakukan `git pull origin main` sebelum mulai kerja
+
+---
+
+## 🎨 SB Admin 2 Preview
+
+**Login**
+
+![Login](https://imgur.com/YjGp6Sbl.png)
+
+**Register**
+
+![Register](https://imgur.com/Wj09cu4l.png)
+
+**Dashboard**
+
+![Dashboard](https://imgur.com/CrmOfT5l.png)
+
+**Profile**
+
+![Profile](https://imgur.com/5t4eS1rl.png)
+
+**Logout**
+
+![Logout](https://imgur.com/d9JclOYl.png)
+
+---
+
+## 📜 License
+
+Project ini menggunakan lisensi **MIT** dan dibuat untuk keperluan **Kerja Praktik (KP)**.
+
+---
+
+## 🤝 Credits
+
+* Laravel Framework
+* SB Admin 2 (Start Bootstrap)
+* LaravelEasyNav
+
+---
