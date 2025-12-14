@@ -1,4 +1,4 @@
-# 🚀 Panduan Kolaborasi Project 
+# 🚀 Panduan Project 
 
 Project ini menggunakan **Laravel 10 + SB Admin 2**
 ---
