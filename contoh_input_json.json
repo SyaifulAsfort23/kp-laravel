@@ -1,0 +1,279 @@
+{
+  "matakuliah": {
+    "create": [
+      {
+        "kode_matakuliah": "IF101",
+        "nama_matakuliah": "Algoritma dan Struktur Data",
+        "type_matakuliah": "Teori",
+        "semester": "3",
+        "sks": 3
+      },
+      {
+        "kode_matakuliah": "IF102",
+        "nama_matakuliah": "Praktikum Pemrograman Web",
+        "type_matakuliah": "Praktikum",
+        "semester": "4",
+        "sks": 2
+      },
+      {
+        "kode_matakuliah": "IF103",
+        "nama_matakuliah": "Basis Data",
+        "type_matakuliah": "Teori dan Praktikum",
+        "semester": "5",
+        "sks": 4
+      },
+      {
+        "kode_matakuliah": "IF104",
+        "nama_matakuliah": "Pemrograman Berorientasi Objek",
+        "type_matakuliah": "Teori",
+        "semester": "4",
+        "sks": 3
+      },
+      {
+        "kode_matakuliah": "IF105",
+        "nama_matakuliah": "Jaringan Komputer",
+        "type_matakuliah": "Teori dan Praktikum",
+        "semester": "5",
+        "sks": 3
+      }
+    ],
+    "update": {
+      "kode_matakuliah": "IF101",
+      "nama_matakuliah": "Algoritma dan Struktur Data (Updated)",
+      "type_matakuliah": "Teori",
+      "semester": "3",
+      "sks": 4
+    }
+  },
+  "ruangan": {
+    "create": [
+      {
+        "kode_ruangan": "LAB-01",
+        "nama_ruangan": "Laboratorium Komputer 1",
+        "kapasitas_ruangan": "40",
+        "type_ruangan": "Laboratorium"
+      },
+      {
+        "kode_ruangan": "A-101",
+        "nama_ruangan": "Ruang Kelas A-101",
+        "kapasitas_ruangan": "50",
+        "type_ruangan": "Kelas"
+      },
+      {
+        "kode_ruangan": "SEM-01",
+        "nama_ruangan": "Ruang Seminar",
+        "kapasitas_ruangan": "100",
+        "type_ruangan": "Seminar"
+      },
+      {
+        "kode_ruangan": "LAB-02",
+        "nama_ruangan": "Laboratorium Komputer 2",
+        "kapasitas_ruangan": "35",
+        "type_ruangan": "Laboratorium"
+      },
+      {
+        "kode_ruangan": "B-201",
+        "nama_ruangan": "Ruang Kelas B-201",
+        "kapasitas_ruangan": "45",
+        "type_ruangan": "Kelas"
+      }
+    ],
+    "update": {
+      "kode_ruangan": "LAB-01",
+      "nama_ruangan": "Laboratorium Komputer 1 (Updated)",
+      "kapasitas_ruangan": "45",
+      "type_ruangan": "Laboratorium"
+    }
+  },
+  "dosen": {
+    "create": [
+      {
+        "nip": "198001012003121001",
+        "nama": "Dr. Ahmad Wijaya, S.T., M.T.",
+        "matakuliahnya": "Algoritma dan Struktur Data"
+      },
+      {
+        "nip": "198502152010121002",
+        "nama": "Prof. Dr. Siti Nurhaliza, S.Kom., M.Kom.",
+        "matakuliahnya": "Basis Data"
+      },
+      {
+        "nip": "199003202015031003",
+        "nama": "Budi Santoso, S.T., M.Eng.",
+        "matakuliahnya": "Pemrograman Web"
+      },
+      {
+        "nip": "198705152008121004",
+        "nama": "Dr. Rina Wati, S.Kom., M.T.",
+        "matakuliahnya": "Jaringan Komputer"
+      },
+      {
+        "nip": "199205102012031005",
+        "nama": "Muhammad Rizki, S.T., M.Sc.",
+        "matakuliahnya": "Pemrograman Berorientasi Objek"
+      }
+    ],
+    "update": {
+      "nip": "198001012003121001",
+      "nama": "Dr. Ahmad Wijaya, S.T., M.T., Ph.D."
+    }
+  },
+  "hari": {
+    "create": [
+      {
+        "kode_hari": "SEN",
+        "hari": "Senin"
+      },
+      {
+        "kode_hari": "SEL",
+        "hari": "Selasa"
+      },
+      {
+        "kode_hari": "RAB",
+        "hari": "Rabu"
+      },
+      {
+        "kode_hari": "KAM",
+        "hari": "Kamis"
+      },
+      {
+        "kode_hari": "JUM",
+        "hari": "Jumat"
+      }
+    ],
+    "update": {
+      "kode_hari": "SEN",
+      "hari": "Senin"
+    }
+  },
+  "jam": {
+    "create": [
+      {
+        "kode_jam": "J01",
+        "jamnya": "08:00 - 09:00"
+      },
+      {
+        "kode_jam": "J02",
+        "jamnya": "09:00 - 10:00"
+      },
+      {
+        "kode_jam": "J03",
+        "jamnya": "10:00 - 11:00"
+      },
+      {
+        "kode_jam": "J04",
+        "jamnya": "11:00 - 12:00"
+      },
+      {
+        "kode_jam": "J05",
+        "jamnya": "13:00 - 14:00"
+      },
+      {
+        "kode_jam": "J06",
+        "jamnya": "14:00 - 15:00"
+      },
+      {
+        "kode_jam": "J07",
+        "jamnya": "15:00 - 16:00"
+      },
+      {
+        "kode_jam": "J08",
+        "jamnya": "16:00 - 17:00"
+      }
+    ],
+    "update": {
+      "kode_jam": "J01",
+      "jamnya": "08:00 - 09:30"
+    }
+  },
+  "periode": {
+    "create": [
+      {
+        "name": "Semester Ganjil 2024/2025"
+      },
+      {
+        "name": "Semester Genap 2024/2025"
+      },
+      {
+        "name": "Semester Ganjil 2023/2024"
+      },
+      {
+        "name": "Semester Pendek 2024"
+      }
+    ],
+    "update": {
+      "name": "Semester Ganjil 2024/2025 (Updated)"
+    }
+  },
+  "jadwal": {
+    "create": [
+      {
+        "matakuliah_id": 1,
+        "dosen_id": 1,
+        "periode_id": 1,
+        "jumlah_mhs": 35
+      },
+      {
+        "matakuliah_id": 2,
+        "dosen_id": 2,
+        "periode_id": 1,
+        "jumlah_mhs": 40
+      },
+      {
+        "matakuliah_id": 3,
+        "dosen_id": 3,
+        "periode_id": 1,
+        "jumlah_mhs": 25
+      },
+      {
+        "matakuliah_id": 4,
+        "dosen_id": 4,
+        "periode_id": 1,
+        "jumlah_mhs": 30
+      },
+      {
+        "matakuliah_id": 5,
+        "dosen_id": 5,
+        "periode_id": 1,
+        "jumlah_mhs": 28
+      }
+    ],
+    "update": {
+      "matakuliah_id": 1,
+      "dosen_id": 2,
+      "periode_id": 1,
+      "jumlah_mhs": 38
+    }
+  },
+  "user": {
+    "create": [
+      {
+        "name": "John",
+        "last_name": "Doe",
+        "email": "john.doe@example.com",
+        "password": "password123",
+        "password_confirmation": "password123"
+      },
+      {
+        "name": "Jane",
+        "last_name": "Smith",
+        "email": "jane.smith@example.com",
+        "password": "securePass456",
+        "password_confirmation": "securePass456"
+      },
+      {
+        "name": "Admin",
+        "last_name": "System",
+        "email": "admin@example.com",
+        "password": "admin123",
+        "password_confirmation": "admin123"
+      }
+    ],
+    "update": {
+      "name": "John",
+      "last_name": "Doe Updated",
+      "email": "john.doe.updated@example.com"
+    }
+  }
+}
+
